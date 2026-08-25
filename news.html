@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABC News - News Categories</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- icon link start -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- icon link end  -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+
+
+<!-- nav start -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+    <div class="container">
+        <!-- Brand Logo & Name -->
+        <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
+            <img src="logo.jpg" alt="Logo" width="35" height="35" class="d-inline-block align-text-top me-2 rounded-circle bg-white">
+            InfoPortal
+        </a>
+
+        <!-- Toggle Button for Mobile View -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarContent">
+            <!-- Centered Menu Items -->
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="news.html">News Categories</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                <li class="nav-item"><a class="nav-link" href="login.html">Login/Register</a></li>
+            </ul>
+
+            <!-- Search Bar on the Right -->
+            <form class="d-flex" role="search">
+                <input class="form-control me-2" type="search" placeholder="Search news..." aria-label="Search">
+                <button class="btn btn-outline-dark" type="submit">
+                    <i class="fas fa-search"></i>
+                </button>
+            </form>
+        </div>
+    </div>
+</nav>
+<!-- nav end -->
+
+    <main class="container my-4 flex-grow-1">
+        <!-- Breadcrumb -->
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                <li class="breadcrumb-item active">Category List</li>
+            </ol>
+        </nav>
+
+        <h2 class="mb-3 fw-bold">Article Categories</h2>
+
+        <!-- Category Filter Buttons -->
+        <div class="mb-4 d-flex flex-wrap gap-2">
+            <button class="btn btn-primary btn-sm rounded-pill px-3">All News</button>
+            <button class="btn btn-outline-primary btn-sm rounded-pill px-3">Technology</button>
+            <button class="btn btn-outline-primary btn-sm rounded-pill px-3">Business</button>
+            <button class="btn btn-outline-primary btn-sm rounded-pill px-3">Sports</button>
+            <button class="btn btn-outline-primary btn-sm rounded-pill px-3">Environment</button>
+        </div>
+
+        <!-- News List -->
+        <div class="list-group shadow-sm mb-4">
+            <!-- Item 1 -->
+            <a href="details.html" class="list-group-item list-group-item-action p-3 d-flex justify-content-between align-items-center">
+                <div>
+                    <h5 class="mb-1 text-primary fw-semibold">Tech Trends in Web Development</h5>
+                    <small class="text-muted"><i class="fas fa-folder me-1"></i>Technology | <i class="fas fa-calendar-alt me-1"></i>Published: Aug 2026</small>
+                </div>
+                <span class="badge bg-primary rounded-pill px-3 py-2">Read <i class="fas fa-arrow-right ms-1"></i></span>
+            </a>
+
+            <!-- Item 2 -->
+            <a href="details.html" class="list-group-item list-group-item-action p-3 d-flex justify-content-between align-items-center">
+                <div>
+                    <h5 class="mb-1 text-primary fw-semibold">Renewable Energy Developments</h5>
+                    <small class="text-muted"><i class="fas fa-folder me-1"></i>Environment | <i class="fas fa-calendar-alt me-1"></i>Published: Aug 2026</small>
+                </div>
+                <span class="badge bg-primary rounded-pill px-3 py-2">Read <i class="fas fa-arrow-right ms-1"></i></span>
+            </a>
+
+            <!-- Item 3 -->
+            <a href="details.html" class="list-group-item list-group-item-action p-3 d-flex justify-content-between align-items-center">
+                <div>
+                    <h5 class="mb-1 text-primary fw-semibold">Global Stock Market Highlights & Future Predictions</h5>
+                    <small class="text-muted"><i class="fas fa-folder me-1"></i>Business | <i class="fas fa-calendar-alt me-1"></i>Published: Aug 2026</small>
+                </div>
+                <span class="badge bg-primary rounded-pill px-3 py-2">Read <i class="fas fa-arrow-right ms-1"></i></span>
+            </a>
+
+            <!-- Item 4 -->
+            <a href="details.html" class="list-group-item list-group-item-action p-3 d-flex justify-content-between align-items-center">
+                <div>
+                    <h5 class="mb-1 text-primary fw-semibold">Upcoming International Sports Tournaments 2026</h5>
+                    <small class="text-muted"><i class="fas fa-folder me-1"></i>Sports | <i class="fas fa-calendar-alt me-1"></i>Published: Aug 2026</small>
+                </div>
+                <span class="badge bg-primary rounded-pill px-3 py-2">Read <i class="fas fa-arrow-right ms-1"></i></span>
+            </a>
+        </div>
+
+       
+    </main>
+
+    <!-- footer start  -->
+    <footer class="bg-dark text-white py-3 mt-auto">
+        <div class="container-fluid px-4 px-md-5 d-flex justify-content-between align-items-center">
+            <!-- Left Side: Copyright Text -->
+            <p class="mb-0">&copy; 2026 InfoPortal. All rights reserved By Kowshik Arefin</p>
+
+            <!-- Right Side: Social Icons -->
+            <div class="pe-3 pe-md-4">
+                <a href="#" class="text-white me-3 text-decoration-none" title="Facebook">
+                    <i class="fab fa-facebook fa-lg"></i>
+                </a>
+                <a href="#" class="text-white me-3 text-decoration-none" title="WhatsApp">
+                    <i class="fab fa-whatsapp fa-lg"></i>
+                </a>
+                <a href="#" class="text-white text-decoration-none" title="Instagram">
+                    <i class="fab fa-instagram fa-lg"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+    <!-- footer end -->
+
+    <script src="script.js"></script>
+</body>
+
+</html>
